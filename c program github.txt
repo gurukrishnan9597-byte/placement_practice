@@ -1,0 +1,140 @@
+5.DIG FACT
+
+#include<stdio.h>
+int main()
+{
+    int num;
+    int temp =num;
+    int fact=1,sum=0;
+    while(num!=0)
+    {
+       int dig=num%10;
+       fact=1;
+       for(int itr=1;itr<=dig;itr+=1)
+        fact*=itr;
+       num/=10;
+       sum+=fact;
+}
+if(sum==temp)
+    printf("strong");
+else
+    printf("not");
+
+    return 0;
+}
+
+6.Break Statement
+
+#include<stdio.h>
+int main()
+{
+    int num;
+    scanf("%d",&num);
+    for(int itr=1;itr<=num;itr+=1)
+    {
+        if(itr==5)
+            break;
+        printf("%d",itr);
+    }
+}
+
+7.Continue statement
+
+#include<stdio.h>
+int main()
+{
+    int num;
+    scanf("%d",&num);
+    for(int itr=1;itr<=num;itr+=1)
+    {
+        if(itr==5)
+            continue;
+        printf("%d",itr);
+    }
+}
+
+8.Prime number 
+
+{
+int num,itr;
+scanf("%d",&num);
+if(num==1 || num==2 || num==3)
+    printf("prime");
+else{
+    int itr;
+    for(itr=2;itr<=num/2;itr+=1)
+    {
+        if(num%itr==0)
+            break;
+    }
+    if(itr<=num/2)
+        printf("not prime");
+    else
+        printf("prime ");}
+}
+
+9.patterns
+
+#include<stdio.h>
+int main()
+{
+    int num,row,col;
+    scanf("%d",&num);
+    for(row=1;row<=num+;printf("\n"),row++)
+    {
+        for(col=1;col<=row;col++)
+            printf(" * ");
+    }
+    return 0;
+}
+
+10.square patterns
+
+#include<stdio.h>
+int main()
+{
+    int num,row,col;
+    scanf("%d",&num);
+    for(row=1;row<=num;printf("\n"),row+=1)
+    {
+        for(col=1;col<=num;col+=1)
+        {
+            if(row==1 || row==num ||col==1 || col==num)
+                printf(" * ");
+            else printf("   ");
+        }
+    }
+    return 0;
+}
+
+11.number patterns
+#include<stdio.h>
+int main()
+{
+    int num,row,col;
+    scanf("%d",&num);
+    for(row=1;row<=num;printf("\n"),row+=1)
+    {
+        for(col=1;col<=num;col+=1)
+            printf("% d ",col);
+    }
+}
+
+12.FUNCTIONS
+
+#include<stdio.h>
+void sum_of_two();
+int main()//WITHOUT RETURN AND WITHOUT PARAMETER
+
+sum_of_two();
+    printf("\nEND OF THE PROGRAM");
+
+    return 0;
+}
+void sum_of_two()
+{
+    int num1,num2;
+    scanf("%d%d",&num1,&num2);
+    int sum=num1+num2;
+    printf("SUM IS : %d",sum);
+}*/
